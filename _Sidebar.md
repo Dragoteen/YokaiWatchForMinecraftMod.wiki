@@ -1,3 +1,3 @@
-#* [**Home**](Home)
-#* [**Items**](Items)
-#* [**Blocks**](Blocks)
+* # [**Home**](Home)
+* # [**Items**](Items)
+* # [**Blocks**](Blocks)
