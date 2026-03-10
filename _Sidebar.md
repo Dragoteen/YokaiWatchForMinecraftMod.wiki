@@ -1,3 +1,3 @@
-* [**Home**] (google.com)
+* [**Home**](google.com)
 * **Items**
 * **Blocks**
