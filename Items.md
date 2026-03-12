@@ -1,5 +1,3 @@
-# Items
-
 Here is the list of items included in the mod, organized by categories of item:
 ### * [Yo-kai Watches](#yo-kai-watches)
 ### * [Dream links](#dream-links)
