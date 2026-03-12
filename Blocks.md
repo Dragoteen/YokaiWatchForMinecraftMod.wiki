@@ -1,5 +1,7 @@
 Here is the list of blocks included in the mod:
 
+This mod adds **3** blocks:
+
 | Texture | Block | Usage | Status |
 |---------|-------|-------|--------|
 | ![Magnetite Block](https://github.com/Dragoteen/YokaiWatchForMinecraftMod/tree/master/src/main/resources/assets/ywformc/textures/block/bloc_de_magnetite.png) | Magnetite Block | Compacting 9 Colored Amulets | [Test block] |
