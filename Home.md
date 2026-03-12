@@ -5,7 +5,7 @@ You can find what you are looking for via the different pages organized into cat
 
 | Category | Page |
 |:--------:|:----:|
-| Items | ➡️[Items](/wiki/Items)⬅️ |
-| Blocks | ➡️[Blocks](/wiki/Blocks)⬅️ |
-| Creative tabs | ➡️[Creative tabs](/wiki/Creative_tabs)⬅️ |
-| Recipes| ➡️[Recipes](/wiki/Recipes)⬅️ |
+| Items | ➡️[Items](/Dragoteen/YokaiWatchForMinecraftMod/wiki/Items)⬅️ |
+| Blocks | ➡️[Blocks](/Dragoteen/YokaiWatchForMinecraftMod/wiki/Blocks)⬅️ |
+| Creative tabs | ➡️[Creative tabs](/Dragoteen/YokaiWatchForMinecraftMod/wiki/Creative_tabs)⬅️ |
+| Recipes| ➡️[Recipes](/Dragoteen/YokaiWatchForMinecraftMod/wiki/Recipes)⬅️ |
