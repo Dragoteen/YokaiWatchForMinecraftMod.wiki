@@ -1,10 +1,4 @@
 Here is the list of items included in the mod, organized by categories of item:
-### * [Yo-kai Watches](#yo-kai-watches)
-### * [Dream links](#dream-links)
-### * [|Armatrésors|](#armatrésors)
-### * [Blasters 2 keys](#blasters-2-keys)
-### * [Others items](#others-items)
-### * [Manufacturing elements](#manufacturing-elements)
 
 ***
 
