@@ -1,5 +1,3 @@
-# Blocks
-
 Here is the list of blocks included in the mod:
 
 | Texture | Block | Usage | Status |
