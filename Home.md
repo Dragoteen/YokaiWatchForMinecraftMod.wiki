@@ -8,4 +8,5 @@ You can find what you are looking for via the different pages organized into cat
 | Items | ➡️[Items](/Dragoteen/YokaiWatchForMinecraftMod/wiki/Items)⬅️ |
 | Blocks | ➡️[Blocks](/Dragoteen/YokaiWatchForMinecraftMod/wiki/Blocks)⬅️ |
 | Creative tabs | ➡️[Creative tabs](/Dragoteen/YokaiWatchForMinecraftMod/wiki/Creative_tabs)⬅️ |
+| Musics | ➡️[Musics](/Dragoteen/YokaiWatchForMinecraftMod/wiki/Musics)⬅️ |
 | Recipes| ➡️[Recipes](/Dragoteen/YokaiWatchForMinecraftMod/wiki/Recipes)⬅️ |
